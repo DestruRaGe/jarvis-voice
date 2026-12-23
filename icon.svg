@@ -1,0 +1,13 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="jv-icon-grad" x1="8" y1="7" x2="29" y2="28" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#67C7FE"/>
+      <stop offset="1" stop-color="#3F77D8"/>
+    </linearGradient>
+  </defs>
+  <rect x="10.5" y="7" width="7" height="13" rx="3.5" fill="url(#jv-icon-grad)"/>
+  <path d="M8 17.5a6 6 0 0 0 12 0" stroke="url(#jv-icon-grad)" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M14 23.5v4" stroke="url(#jv-icon-grad)" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M22.5 10a6.5 6.5 0 0 1 0 9" stroke="url(#jv-icon-grad)" stroke-width="2.2" stroke-linecap="round" opacity="0.85"/>
+  <path d="M25.5 7.5a9.5 9.5 0 0 1 0 14" stroke="url(#jv-icon-grad)" stroke-width="2.2" stroke-linecap="round" opacity="0.55"/>
+</svg>

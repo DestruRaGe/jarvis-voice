@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Jarvis voice",
+    "description": "Hands-free voice prompting: say “Hey Jarvis” and your command; it is transcribed locally and sent to the session as a prompt. Replies are written in a Jarvis manner and read aloud. Recognition requires the optional Voice input plugin; English only."
+  }
+}
